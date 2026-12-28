@@ -42,6 +42,7 @@ public class CUConfig extends ConfigBase {
 	public final ConfigFloat maxAllowedStress = f(0.5F, -1F, "maxAllowedStress", Comments.maxAllowedStress);
 	public final ConfigBool trainAssemblyChecks = b(true, "trainAssemblyChecks", Comments.trainAssemblyChecks);
 	public final ConfigFloat maxTrackBlockPlacingDistance = f(16F, 0F, "maxTrackBlockPlacingDistance", Comments.maxTrackBlockPlacingDistance);
+	public final ConfigBool bogeyAutoGlue = b(true, "bogeyAutoGlue", Comments.bogeyAutoGlue);
 
 	public final ConfigGroup glue = group(1, "glue", Comments.glue);
 	public final ConfigFloat maxGlueConnectionRange = f(24F, 0F, "maxGlueConnectionRange", Comments.maxGlueConnectionRange);
@@ -65,7 +66,8 @@ public class CUConfig extends ConfigBase {
 			maxTrainRelocationDistance = "Maximum distance a train can be relocated using the wrench.",
 			maxAllowedStress = "Maximum stress from couplings before train derails. Set to -1 to disable stress completely.",
 			trainAssemblyChecks = "Whether to check for valid assembly when placing train tracks",
-			maxTrackBlockPlacingDistance = "Maximum distance a track-targeting block can be placed away from a track.";
+			maxTrackBlockPlacingDistance = "Maximum distance a track-targeting block can be placed away from a track.",
+			bogeyAutoGlue = "Whether bogeys should automatically stick to blocks in front and behind";
 
 		static final String glue = "Stick anything together!",
 			maxGlueConnectionRange = "Maximum distance between two blocks for them to be considered for glue connections.",
