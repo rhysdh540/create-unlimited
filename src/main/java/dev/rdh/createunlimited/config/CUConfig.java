@@ -64,7 +64,7 @@ public class CUConfig extends ConfigBase {
 			extendedDriving = "The minimum turn that trains can drive on. Set to 0.01 if buggy.",
 			maxTrainRelocationDistance = "Maximum distance a train can be relocated using the wrench.",
 			maxAllowedStress = "Maximum stress from couplings before train derails. Set to -1 to disable stress completely.",
-			trainAssemblyChecks = "Whether to check for valid assembly when placing train tracks",
+			trainAssemblyChecks = "Whether to check for valid assembly when assembling trains.",
 			maxTrackBlockPlacingDistance = "Maximum distance a track-targeting block can be placed away from a track.";
 
 		static final String glue = "Stick anything together!",

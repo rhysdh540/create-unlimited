@@ -23,6 +23,11 @@ public abstract class StationBlockEntityMixin {
 		return CUConfig.instance.trainAssemblyChecks.get() ? original : 0;
 	}
 
+	@ModifyExpressionValue(method = "assemble", at = @At(value = "INVOKE", target = "Lcom/simibubi/create/content/trains/entity/CarriageContraption;hasForwardControls()Z"))
+	private boolean forceHasForwardControls(boolean original) {
+		return original || !CUConfig.getOrTrue(CUConfig.instance.trainAssemblyChecks);
+	}	
+
 	@Inject(method = "isValidBogeyOffset", at = @At("HEAD"), cancellable = true)
 	private void disableBogeyOffsetCheck(CallbackInfoReturnable<Boolean> cir) {
 		if(!CUConfig.getOrTrue(CUConfig.instance.trainAssemblyChecks))
